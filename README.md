@@ -7,10 +7,8 @@ Computer Engineering Student at Kasetsart University, Sriracha Campus
 Passionate about FPGA Design, Embedded Systems, Firmware Development, Cybersecurity, and Software Engineering.
 * 🧠  I'm currently learning FPGA Design & Verilog HDL
 
-* 🌍  I'm based in Chonburi , Thailand
-* ✉️  You can contact me at [pongpipatongart.m1@gmail.com](mailto:pongpipatongart.m1@gmail.com)
+* 🌍  I'm based in Chonburi, Thailand
 
-* 👥  I'm looking to collaborate on Embedded Firmware, Cybersecurity, and FPGA Projects
 
 ### 🛠️ Featured Projects
 
