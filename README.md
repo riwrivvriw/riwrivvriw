@@ -4,7 +4,7 @@ Hi My name is Pongpipat Angart (Riw)
 Computer Engineering Student at Kasetsart University, Sriracha Campus
 ---------------------------------------------------------------------
 
-Passionate about Embedded Systems, Firmware Development, Cybersecurity, and FPGA Design.
+Passionate about FPGA Design, Embedded Systems, Firmware Development, Cybersecurity, and Software Engineering.
 * 🧠  I'm currently learning FPGA Design & Verilog HDL
 
 * 🌍  I'm based in Chonburi , Thailand
