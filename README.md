@@ -17,7 +17,7 @@ Passionate about FPGA Design, Embedded Systems, Firmware Development, Cybersecur
 | **[verilog-journey](https://github.com/riwrivvriw/verilog-journey)** | Digital logic designs, FPGA experiments, and hardware description language (Verilog HDL) code implementations. | `Verilog` `FPGA` `Digital Logic` |
 | **[NSC Pill Counter with Edge Computing](https://github.com/NSC-Pill-Counter-with-Edge-Computing/Pill-Counter)** | Edge computing-based automated pill counter system for real-time medication classification on edge hardware. | `Python` `Edge AI` `yolov8n` `RPi 5` |
 | **[ParkAnywhere Backend](https://github.com/riwrivvriw/ParkAnywhere_backend)** | Smart parking management system backend integrating ESP32 IoT microcontrollers over MQTT protocol. | `NodeJS` `ESP32` `MQTT` `EMQX` |
-| **[Laemchabang Hospital Dashboard](https://github.com/Laemchabang-Internship-s-Project/Dashboard-Backend)** | Real-time hospital queue and status monitoring backend powered by FastAPI and Redis Pub/Sub architecture. | `FastAPI` `Python` `Redis` `Docker`|
+| **[Laemchabang Hospital Dashboard](https://github.com/Laemchabang-Internship-s-Project/Dashboard-Backend)** | Real-time hospital queue and status monitoring backend powered by FastAPI and Redis Pub/Sub architecture. | `FastAPI` `Python` `SSE` `Redis` `Docker`|
 | **[Sheet Market App](https://github.com/HolySheetKuSRC/sheet-market-app)** | Mobile application frontend for an educational marketplace, facilitating note sharing and resource distribution. | `React Native` `TypeScript`|
 | **[GrowthSheet Backend](https://github.com/YummyAom/Growthsheet_Backend)** | RESTful backend services powering the GrowthSheet educational marketplace platform. | `Java` `Spring Boot` `Docker` `Microservices` `Redis` |
 
